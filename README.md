@@ -10,3 +10,4 @@ ShadowRocket config, for claude/openai/ ...
 ```text
 https://cdn.jsdelivr.net/gh/Hu-Wentao/sr-modules@main/claude.module
 ```
+5. 点击模块, 选择`编辑参数`,填入相关规则/规则组名称
