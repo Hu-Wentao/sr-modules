@@ -7,6 +7,7 @@
 [Rule]
 # === TEST ===
 DOMAIN,ip.im,{{{分流策略}}}
+
 # === 核心域名 ===
 DOMAIN-SUFFIX,anthropic.com,{{{分流策略}}}
 DOMAIN-SUFFIX,claude.ai,{{{分流策略}}}
