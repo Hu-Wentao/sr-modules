@@ -5,6 +5,8 @@
 #!arguments-desc=分流策略\n\n· 默认使用首页节点进行分流\n\n· 可以输入节点名称或者代理分组名称进行修改\n\n屏蔽策略\n\n· 默认屏蔽，可选填 Proxy 等其他策略
 
 [Rule]
+# === TEST ===
+DOMAIN,ip.im,{{{分流策略}}}
 # === 核心域名 ===
 DOMAIN-SUFFIX,anthropic.com,{{{分流策略}}}
 DOMAIN-SUFFIX,claude.ai,{{{分流策略}}}
