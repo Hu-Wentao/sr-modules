@@ -1,0 +1,45 @@
+#!name=OpenAI / GPT 分流规则
+#!desc=OpenAI、GPT 及相关 CDN、遥测、客服域名与 IP 兜底规则
+#!category=AI
+#!arguments=分流策略:PROXY, 屏蔽策略:REJECT-DROP
+#!arguments-desc=分流策略\n\n· 默认使用首页节点进行分流\n\n· 可以输入节点名称或者代理分组名称进行修改\n\n屏蔽策略\n\n· 默认屏蔽，可选填 Proxy 等其他策略
+
+[Rule]
+# === 核心域名 ===
+DOMAIN-SUFFIX,openai.com,{{{分流策略}}}
+DOMAIN-SUFFIX,chatgpt.com,{{{分流策略}}}
+DOMAIN-SUFFIX,oaistatic.com,{{{分流策略}}}
+DOMAIN-SUFFIX,oaiusercontent.com,{{{分流策略}}}
+DOMAIN-SUFFIX,sora.com,{{{分流策略}}}
+DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net,{{{分流策略}}}
+# === ChatGPT 高级语音，LiveKit 主机名动态分配 ===
+DOMAIN-SUFFIX,livekit.cloud,{{{分流策略}}}
+
+# === CDN 和静态资源 ===
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net,{{{分流策略}}}
+DOMAIN-SUFFIX,openaicom.imgix.net,{{{分流策略}}}
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,{{{分流策略}}}
+DOMAIN,production-openaicom-storage.azureedge.net,{{{分流策略}}}
+DOMAIN,openaicomproductionae4b.blob.core.windows.net,{{{分流策略}}}
+
+# === 认证 / 内容 ===
+DOMAIN,cdn.auth0.com,{{{分流策略}}}
+DOMAIN,client-api.arkoselabs.com,{{{分流策略}}}
+DOMAIN,openai-api.arkoselabs.com,{{{分流策略}}}
+
+# === 监控和遥测 ===
+DOMAIN-SUFFIX,sentry.io,{{{屏蔽策略}}}
+DOMAIN-SUFFIX,statsigapi.net,{{{屏蔽策略}}}
+DOMAIN,browser-intake-us5-datadoghq.com,{{{屏蔽策略}}}
+DOMAIN-KEYWORD,datadog,{{{屏蔽策略}}}
+DOMAIN-KEYWORD,sift,{{{屏蔽策略}}}
+
+# === 客服 / 第三方 widget ===
+
+# === IP 段 / ASN 兜底 ===
+
+# === 关键词兜底 ===
+DOMAIN-KEYWORD,openai,{{{分流策略}}}
+DOMAIN-KEYWORD,gpt,{{{分流策略}}}
+DOMAIN-KEYWORD,datadog,{{{分流策略}}}
+DOMAIN-KEYWORD,sentry,{{{分流策略}}}
