@@ -16,8 +16,8 @@ DOMAIN-SUFFIX,dl.google.com,{{{分流策略}}}
 
 
 # === 监控和遥测 ===
-DOMAIN-SUFFIX,adtrafficquality.google,{{{屏蔽策略}}}
-DOMAIN-SUFFIX,google-analytics.com,{{{屏蔽策略}}}
+DOMAIN-SUFFIX,adtrafficquality.google,{{{分流策略}}}
+DOMAIN-SUFFIX,google-analytics.com,{{{分流策略}}}
 
 # === 客服 / 第三方 widget ===
 
