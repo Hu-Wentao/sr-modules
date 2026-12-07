@@ -9,6 +9,8 @@
 DOMAIN-SUFFIX,gemini.google.com,{{{分流策略}}}
 DOMAIN-SUFFIX,google.cn,{{{屏蔽策略}}}
 
+DOMAIN-SUFFIX,googleadservices.com,{{{分流策略}}}
+
 # === CDN 和静态资源 ===
 DOMAIN-SUFFIX,dl.google.com,{{{分流策略}}}
 
